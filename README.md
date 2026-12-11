@@ -1,4 +1,4 @@
-# SC-300 labs, updated
+# SC-300 Identity and Access Administrator labs
 
 My own lab guides for **SC-300: Microsoft Identity and Access Administrator**, rewritten for the Microsoft Entra admin center as it looks at the end of 2026.
 
