@@ -4,17 +4,7 @@ My own lab guides for **SC-300: Microsoft Identity and Access Administrator**, r
 
 I passed SC-300 using Microsoft's official labs ([MicrosoftLearning/SC-300-Identity-and-Access-Administrator](https://github.com/MicrosoftLearning/SC-300-Identity-and-Access-Administrator)). A lot of the click-paths in them no longer match the portal: menus have moved, some policies have moved into Conditional Access, and some features now need a different licence. Labs 00-28 follow the same numbers and scenarios as Microsoft's labs, with the steps rewritten and checked against the current Microsoft Learn docs. Labs 29-45 are extra labs covering exam skills (as of 28 October 2026) that the course labs don't.
 
-Each lab has the same layout:
-
-- A header line with the **time**, **licence** and least-privileged **role**
-- **Scenario**: what you're trying to achieve
-- **Why this lab exists** (Labs 29-45): which exam skills the lab covers that the course labs leave out
-- **Before you start** (when there are prerequisites), then the **exercises**
-- **Check it worked** and **Clean up**
-- **Gotchas** worth knowing before you start
-- **Sources**: the Microsoft Learn pages the steps were checked against
-
-Menu names and settings are written exactly as they appear in the portal (US spelling); everything else uses UK spelling.
+Every lab starts with the time, licence and least-privileged role, then a scenario, the exercises, **Check it worked**, **Clean up**, **Gotchas**, and the Microsoft Learn **Sources** the steps were checked against. Labs 29-45 also say which exam skills they cover that the course labs don't.
 
 ## Labs
 
@@ -71,13 +61,7 @@ The **Exam area** column uses the four sections of the SC-300 skills outline: us
 
 ## How these were checked
 
-Labs 00-28 have been run click by click in a lab tenant and passed (December 2026). For all labs, the following was also checked:
-
-- Every menu path and setting name was compared with the current Microsoft Learn page listed under **Sources**.
-- All Microsoft Learn links open (no 404s or redirects).
-- PowerShell snippets parse in PowerShell 7, and every cmdlet and parameter used appears in its Microsoft Learn reference page.
-- KQL queries parse with the Kusto language library, and every column used exists in the SigninLogs, AuditLogs and AADProvisioningLogs schemas.
-- The YAML and bash snippets parse.
+Labs 00-28 have been run click by click in a lab tenant and passed (December 2026). Every menu path was also compared with the Microsoft Learn page listed under **Sources**, and the PowerShell, KQL, YAML and bash snippets all parse.
 
 ## Lab tenant
 
