@@ -1,10 +1,12 @@
 # SC-300 Identity and Access Administrator labs
 
-My own lab guides for **SC-300: Microsoft Identity and Access Administrator**, rewritten for the Microsoft Entra admin center as it looks at the end of 2026.
+Lab guides for **SC-300: Microsoft Identity and Access Administrator**, rewritten for the Microsoft Entra admin center as it looks at the end of 2026.
 
 I passed SC-300 using Microsoft's official labs ([MicrosoftLearning/SC-300-Identity-and-Access-Administrator](https://github.com/MicrosoftLearning/SC-300-Identity-and-Access-Administrator)). A lot of the click-paths in them no longer match the portal: menus have moved, some policies have moved into Conditional Access, and some features now need a different licence. Labs 00-28 follow the same numbers and scenarios as Microsoft's labs, with the steps rewritten and checked against the current Microsoft Learn docs. Labs 29-45 are extra labs covering exam skills (as of 28 October 2026) that the course labs don't.
 
 Every lab starts with the time, licence and least-privileged role, then a scenario, the exercises, **Check it worked**, **Clean up**, **Gotchas**, and the Microsoft Learn **Sources** the steps were checked against. Labs 29-45 also say which exam skills they cover that the course labs don't.
+
+I wrote these with help from an AI assistant. I ran Labs 00-28 myself in a lab tenant; Labs 29-45 have only been checked against the Microsoft Learn docs so far, so test them before relying on them.
 
 ## Labs
 
