@@ -74,9 +74,8 @@ Leave these settings in place. They're sensible defaults.
 
 ## Gotchas
 
-- Each Microsoft datacentre keeps its own counter, so a user may get a few more attempts than the threshold before being locked.
-- If you have on-premises AD, set the AD lockout threshold **higher** than the Entra one and the AD duration **longer**, so Entra locks attackers out before AD locks the real account.
-- The on-premises **Password Protection** agent (where **Mode** applies) is a separate install on domain controllers.
+- The number of failed attempts before a lockout can be slightly off from the threshold you set, so don't expect the test to lock on exactly the 10th try.
+- If you have on-premises AD (pass-through authentication or hybrid), set the AD lockout threshold at least two to three times **higher** than the Entra one, and make the Entra duration **longer** than the AD one (Entra counts in seconds, AD in minutes). That way Entra locks attackers out before AD locks the real account.
 
 ## Sources
 
