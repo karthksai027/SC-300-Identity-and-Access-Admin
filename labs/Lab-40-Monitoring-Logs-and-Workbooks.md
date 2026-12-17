@@ -90,7 +90,6 @@ Delete the diagnostic setting and the Azure resources (or keep Log Analytics for
 ## Gotchas
 
 - You can create several diagnostic settings to send logs to different places. Custom security attribute audit logs need a separate setting made by an **Attribute Log Administrator**.
-- Sign-in log export needs **P1/P2**. Audit log export works on Free.
 - Log Analytics and Event Hubs cost money by volume; non-interactive sign-ins are noisy.
 
 ## Sources

@@ -92,7 +92,6 @@ Remove Allan's scoped role, delete both admin units, delete the attribute assign
 
 - Administrative unit members can be **users, groups and devices**. Adding a group doesn't add its members.
 - Attribute sets **can't be renamed or deleted**, and attributes can only be **deactivated** (deactivating doesn't remove existing assignments). Limits: 500 active attributes per tenant, 100 predefined values per attribute.
-- Branding shows only after the user name is entered (or with a tenant-specific URL).
 
 ## Sources
 

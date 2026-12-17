@@ -57,7 +57,6 @@ Set **Provisioning Status** to **Off**, delete the test accounts in the SaaS app
 
 ## Gotchas
 
-- Provisioning creates accounts; **single sign-on** ([Lab 36](Lab-36-SAML-SSO-App-Roles-Collections.md)) lets people sign in to them. You usually want both.
 - If an app goes into **quarantine**, repeated failures (often a bad token) have paused it. Fix the credentials and restart provisioning.
 - Users must exist in the app's scope **and** have the matching attribute populated, or the create step fails with a missing-attribute error.
 

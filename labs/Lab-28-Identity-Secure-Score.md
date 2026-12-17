@@ -42,7 +42,6 @@ Nothing to undo. Leave the policies in place if the tenant is for practice only.
 
 - You can change a recommendation's status. **Resolved through third party** or **alternate mitigation** gives full points; **Risk accepted** gives none and hides it; **Ignore** removes it from the calculation. Be honest with these, or the score stops meaning anything.
 - The score in the **Microsoft Defender portal (Microsoft Secure Score > Identity)** uses the same data but can show a slightly different number.
-- Some recommendations need P1/P2 to view details or act.
 
 ## Sources
 

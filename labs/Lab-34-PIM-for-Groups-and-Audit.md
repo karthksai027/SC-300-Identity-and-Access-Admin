@@ -74,7 +74,6 @@ Remove Miriam's eligible assignment and stop managing the group in PIM (or delet
 
 ## Gotchas
 
-- Every user **eligible** for group membership needs a P2 or ID Governance licence.
 - Activating group membership can take a few minutes to reach apps that cache group claims; users may need to sign out and in again.
 - Changing a group to role-assignable later isn't possible. Create a new group if you need it.
 

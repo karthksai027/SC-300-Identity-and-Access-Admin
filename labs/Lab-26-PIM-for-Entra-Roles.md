@@ -74,7 +74,6 @@ Remove Miriam's assignment if you haven't, and set **Require approval to activat
 
 ## Gotchas
 
-- **Licences:** every user with an *eligible* assignment needs P2 or ID Governance, not just the admin setting it up.
 - **The last Global Administrator** assignment (active or eligible) can't be removed. PIM blocks this so you can't lock yourself out.
 - **Restricting scope** (for example to an administrative unit) is set up from **Entra ID > Roles & admins** or from the administrative unit itself, not in this basic flow.
 - **Activation can take a minute or two** to show up in the portal. Sign out and back in as Miriam if the role doesn't seem to apply.
